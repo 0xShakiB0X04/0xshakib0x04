@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 const TIMELINE = [
   {
-    year: "2025",
+    year: "present",
     title: "Security Research & Bug Bounty",
     desc: "Actively researching vulnerabilities and participating in bug bounty programs focused on web applications, APIs, and modern attack surfaces.",
     icon: "🎯",
